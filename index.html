@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>World Models Europe | A world models event tour across Europe</title>
+<meta name="description" content="World Models Europe is a tour of world models evenings across Europe: Stockholm 18 Dec, Copenhagen 22 Dec, Amsterdam 23 Dec, Paris 29 Dec 2026, London next. Panels, debates and drinks on AI that learns how the world works.">
+<meta name="theme-color" content="#0e1230">
+<link rel="canonical" href="https://worldmodelseurope.eu/">
+<meta property="og:title" content="World Models Europe | A world models event tour across Europe">
+<meta property="og:description" content="World Models Europe is a tour of world models evenings across Europe: Stockholm 18 Dec, Copenhagen 22 Dec, Amsterdam 23 Dec, Paris 29 Dec 2026, London next. Panels, debates and drinks on AI that learns how the world works.">
+<meta property="og:image" content="https://worldmodelseurope.eu/assets/og-sky.jpg">
+<meta property="og:url" content="https://worldmodelseurope.eu/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<script>document.documentElement.classList.add("js");setTimeout(function(){var r=document.documentElement;if(!r.classList.contains("gl-ready"))r.classList.add("no-webgl")},6000)</script>
+<link rel="stylesheet" href="assets/site.css?v=1">
+<style>
+@font-face{font-family:"Space Grotesk";src:url("fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url("fonts/inter-tight-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+.nav{color:#eef1fb;background:transparent;border-color:transparent;--ink:#eef1fb;--ink-2:#c3c9e4;--paper:#0e1230}
+.nav.scrolled{color:var(--ink);background:var(--paper)}
+.hero{--line-2:rgba(214,222,255,.16);--text:#e8ebf6;--soft:#c3c8da;--cyan:#5ee7ff;--violet:#a07bff;--pink:#ff6ad5;
+  --hd:"Space Grotesk","Inter Tight",system-ui,sans-serif;--hs:"Inter Tight",system-ui,sans-serif;--hm:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  position:relative;min-height:92vh;min-height:92svh;display:flex;align-items:center;text-align:center;padding:120px 0 90px;color:var(--text);font-family:var(--hs);
+  background:#0e1230 url("assets/fallback-1440.webp") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 50%,rgba(14,18,48,.35),rgba(14,18,48,.8))}
+.hero .wrap{position:relative;width:100%}
+.hero .grad{background:linear-gradient(90deg,var(--cyan),var(--violet) 52%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .kick{font:500 12px var(--hm);letter-spacing:.16em;text-transform:uppercase;color:var(--cyan)}
+.hero h1{font-family:var(--hd);font-weight:600;color:var(--text);font-size:clamp(44px,8vw,108px);line-height:.96;letter-spacing:-.045em;margin:22px auto 24px;max-width:none;text-shadow:0 4px 40px rgba(5,6,13,.65)}
+.hero .lead{color:var(--soft);font-size:clamp(17px,1.6vw,20px);line-height:1.55;max-width:640px;margin:0 auto 34px;text-shadow:0 2px 18px rgba(5,6,13,.95)}
+.hero .btns{justify-content:center}
+.hero .btn{gap:8px;padding:14px 24px;border-radius:999px;font:600 15px var(--hs)}
+.hero .btn--primary{background:linear-gradient(90deg,var(--cyan),var(--violet));color:#05060d;box-shadow:0 0 34px rgba(94,231,255,.22)}
+.hero .btn--ghost{border:1px solid var(--line-2);color:var(--text);background:rgba(5,6,13,.35)}
+.hero .btn--ghost:hover{border-color:var(--cyan);color:var(--text)}
+
+/* the route: a car drives the tour cities, each lights up when it arrives */
+.hero{padding-bottom:300px}
+.route{position:absolute;left:0;right:0;bottom:0;height:290px;overflow:hidden;pointer-events:none;
+  background:linear-gradient(to bottom,transparent,rgba(14,18,48,.85) 60%,#0e1230)}
+.route__track{position:absolute;left:50%;bottom:0;width:min(1500px,100%);height:100%;transform:translateX(-50%)}
+.route svg{width:100%;height:100%;overflow:visible}
+.route a{pointer-events:auto;cursor:pointer}.route a:hover .lm,.route a:focus-visible .lm{opacity:1!important;filter:drop-shadow(0 0 10px var(--col))}.route a:hover .rl{fill:#5ee7ff}
+.road{stroke:rgba(214,222,255,.28);stroke-width:2;stroke-dasharray:10 12;fill:none}
+.lm{fill:rgba(14,18,48,.55);stroke:var(--col);stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round;opacity:.32;animation:arrive 22s linear infinite;animation-delay:calc(var(--i) * 4s - 0.01s)}
+.city--live .lm{opacity:1;filter:drop-shadow(0 0 8px rgba(94,231,255,.45));animation:none}
+.rl{font:500 15px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;fill:#e8ebf6}
+.rs{font:500 12px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;fill:#9097b0}
+.rs__st{fill:#a07bff}.city--live .rs__st{fill:#5ee7ff}
+.car{animation:drive 22s cubic-bezier(.45,0,.55,1) infinite}
+.car__body{fill:#e8ebf6}.car__win{fill:#0e1230}.car__wh{fill:#05060d;stroke:#a07bff;stroke-width:2}.car__beam{fill:url(#beam)}
+@keyframes drive{0%{transform:translateX(90px);opacity:0}3%{opacity:1}
+ 12%{transform:translateX(90px)}20%{transform:translateX(390px)}30%{transform:translateX(390px)}38%{transform:translateX(690px)}48%{transform:translateX(690px)}
+ 56%{transform:translateX(990px)}66%{transform:translateX(990px)}74%{transform:translateX(1290px)}92%{transform:translateX(1290px);opacity:1}97%,100%{transform:translateX(1500px);opacity:0}}
+/* each city sits dim until the car pulls in, glows while it's there, then stays half lit */
+@keyframes arrive{0%,100%{opacity:.32}}
+.route a:nth-of-type(2) .lm{animation-name:a1}.route a:nth-of-type(3) .lm{animation-name:a2}.route a:nth-of-type(4) .lm{animation-name:a3}.route a:nth-of-type(5) .lm{animation-name:a4}
+.city .lm{animation-delay:0s}
+@keyframes a1{0%,19%{opacity:.32}21%,29%{opacity:1}33%,95%{opacity:.6}100%{opacity:.32}}
+@keyframes a2{0%,37%{opacity:.32}39%,47%{opacity:1}51%,95%{opacity:.6}100%{opacity:.32}}
+@keyframes a3{0%,55%{opacity:.32}57%,65%{opacity:1}69%,95%{opacity:.6}100%{opacity:.32}}
+@keyframes a4{0%,73%{opacity:.32}75%,91%{opacity:1}95%{opacity:.6}100%{opacity:.32}}
+@media (max-width:760px){
+ .hero{padding-bottom:230px}.route{height:220px}
+ .route__track{left:0;width:250%;transform:none;animation:pan 22s cubic-bezier(.45,0,.55,1) infinite}
+ @keyframes pan{0%,12%{transform:translateX(0)}20%,30%{transform:translateX(-12%)}38%,48%{transform:translateX(-30%)}56%,66%{transform:translateX(-48%)}74%,100%{transform:translateX(-60%)}}
+}
+@media (prefers-reduced-motion:reduce){.car,.lm,.route__track{animation:none!important}.car{transform:translateX(90px)}.lm{opacity:.7}}
+
+/* the live galaxy (same 3D engine as Stockholm); the still image stays as the fallback */
+.hero__gl{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .9s ease-out}
+.gl-ready .hero__gl{opacity:1}
+.gl-ready .hero{background-image:none}
+.hero__gl{z-index:0}.hero::before{z-index:1}.hero .wrap,.route{z-index:2}
+.gl-ready .hero::before{background:radial-gradient(60% 45% at 50% 45%,rgba(14,18,48,.5),rgba(14,18,48,.15) 70%,rgba(14,18,48,.45))}
+
+/* Luma calendar embedded in the tour section, so visitors can sign up in place */
+.luma{margin-top:28px;border:1px solid var(--rule);border-radius:16px;overflow:hidden;background:#fff}
+.luma iframe{display:block;width:100%;height:720px;border:0}
+.luma__alt{margin-top:14px;font-size:14px;color:var(--ink-2)}.luma__alt a{color:inherit}
+@media (max-width:640px){.luma iframe{height:820px}}
+
+/* course waitlist: same MailerLite list as the Stockholm study group */
+.course{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;padding:28px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);align-items:center}
+.course h3{margin:10px 0 8px}.course p{color:var(--ink-2)}.course .more{display:inline-block;margin-top:12px;color:var(--ink);font-weight:600}
+.join label{display:block;font-size:14px;font-weight:600}
+.join__row{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+.join input{flex:1 1 200px;min-width:0;font:400 16px inherit;padding:12px 14px;border:1.5px solid var(--rule);border-radius:999px;background:#fff;color:var(--ink)}
+.join input:focus{outline:none;border-color:#a07bff;box-shadow:0 0 0 3px rgba(160,123,255,.2)}
+.join .btn--primary{border:0;cursor:pointer}
+.join__note{margin-top:8px;font-size:13px;color:var(--ink-2)}
+.join__msg{margin-top:6px;font-weight:600;color:#5a3fd0}.join__msg.err{color:#c2185b}
+@media (max-width:899px){.course{grid-template-columns:1fr;gap:20px}}
+
+/* LeCun pull quote between the tour and the night */
+.pull figure{margin:0;padding:40px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.pull blockquote{margin:0;max-width:900px;font-family:"Space Grotesk","Inter Tight",system-ui,sans-serif;font-weight:500;font-size:clamp(24px,3vw,38px);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+.pull figcaption{margin-top:18px;font-size:15px;color:var(--ink-2)}
+.pull figcaption a{color:var(--ink);font-weight:600}
+.pull figcaption span{display:block;margin-top:4px}
+
+/* light pointer to the global tour, under the Europe sign-ups */
+.next-leg{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:22px;padding:14px 18px;border:1px solid var(--rule);border-radius:14px;text-decoration:none;color:var(--ink);font-size:15px;transition:border-color .2s}
+.next-leg:hover{border-color:#a07bff}
+.next-leg__tag{font:500 11px "JetBrains Mono",ui-monospace,monospace;letter-spacing:.12em;color:#fff;background:linear-gradient(90deg,#a07bff,#ff6ad5);border-radius:999px;padding:3px 9px}
+.next-leg__go{margin-left:auto;font-weight:600;color:#7a4fe0}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://worldmodelseurope.eu/#org","name":"World Models Europe","url":"https://worldmodelseurope.eu/","logo":"https://worldmodelseurope.eu/assets/logo.png","description":"A tour of in-person events on world models in AI across Europe: Stockholm, Copenhagen, Amsterdam, Paris and London.","founder":{"@type":"Person","name":"Houda Abouelhouda"},"email":"hello@worldmodelsstockholm.se","sameAs":["https://worldmodelsstockholm.se/","https://luma.com/worldmodels-europe"]},{"@type": "Event", "name": "World Models Stockholm AW", "startDate": "2026-12-18T18:00:00+01:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Stockholm", "address": {"@type": "PostalAddress", "addressLocality": "Stockholm", "addressCountry": "SE"}}, "organizer": {"@id": "https://worldmodelseurope.eu/#org"}, "url": "https://luma.com/v3pe9rgn", "offers": {"@type": "Offer", "url": "https://luma.com/v3pe9rgn", "price": "0", "priceCurrency": "EUR"}},{"@type": "Event", "name": "World Models Europe: Copenhagen Night", "startDate": "2026-12-22T18:30:00+01:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Copenhagen", "address": {"@type": "PostalAddress", "addressLocality": "Copenhagen", "addressCountry": "DK"}}, "organizer": {"@id": "https://worldmodelseurope.eu/#org"}, "url": "https://luma.com/daq79oa8", "offers": {"@type": "Offer", "url": "https://luma.com/daq79oa8", "price": "0", "priceCurrency": "EUR"}},{"@type": "Event", "name": "World Models Europe: Amsterdam Night", "startDate": "2026-12-23T18:30:00+01:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Amsterdam", "address": {"@type": "PostalAddress", "addressLocality": "Amsterdam", "addressCountry": "NL"}}, "organizer": {"@id": "https://worldmodelseurope.eu/#org"}, "url": "https://luma.com/znvli5g4", "offers": {"@type": "Offer", "url": "https://luma.com/znvli5g4", "price": "0", "priceCurrency": "EUR"}},{"@type": "Event", "name": "World Models Europe: Paris Night", "startDate": "2026-12-29T18:30:00+01:00", "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled", "location": {"@type": "Place", "name": "Paris", "address": {"@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR"}}, "organizer": {"@id": "https://worldmodelseurope.eu/#org"}, "url": "https://luma.com/hckpmckj", "offers": {"@type": "Offer", "url": "https://luma.com/hckpmckj", "price": "0", "priceCurrency": "EUR"}}]}</script>
+<!-- UMAMI: add this site in Umami Cloud, then paste its script tag here (data-domains="worldmodelseurope.eu") -->
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a||!window.umami)return;var h=a.href;if(h.indexOf("luma.com/")>-1)umami.track("Luma calendar click");else if(h.indexOf("mailto:")===0)umami.track("Email click");else if(h.indexOf("worldmodels")>-1&&h.indexOf("worldmodelseurope.eu")<0)umami.track("Sister site click")});</script>
+</head>
+<body>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="brand" href="/"><img src="assets/mark-112.webp" alt="" width="28" height="28"><span>World Models Europe</span></a>
+  <div class="nav__links"><a href="#tour">The tour</a><a href="#notify">Get notified</a><a href="#build">Build</a></div>
+  <a class="nav__cta" href="https://luma.com/worldmodels-europe">Get event invites</a>
+</div></nav>
+<main>
+<header class="hero" data-shot="galaxy">
+<canvas id="gl-canvas" class="hero__gl" aria-hidden="true"></canvas><div class="wrap">
+  <div class="kick">A world models tour of Europe</div>
+  <h1>World Models <span class="grad">Europe</span></h1>
+  <p class="lead">One evening of world models talk, five cities this winter. Meet the people building AI that learns how the world works, right where you live.</p>
+  <div class="btns"><a class="btn btn--primary" href="#tour">See the tour <span class="arrow">&rarr;</span></a><a class="btn btn--ghost" href="https://luma.com/worldmodels-europe">Follow the tour on Luma</a></div>
+</div>
+<div class="route"><div class="route__track"><svg viewBox="0 0 1500 290" preserveAspectRatio="xMidYMax meet">
+<defs><linearGradient id="rg" x1="0" x2="1500" y1="0" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5ee7ff"/><stop offset=".5" stop-color="#a07bff"/><stop offset="1" stop-color="#ff6ad5"/></linearGradient>
+<linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#fff6c8" stop-opacity=".55"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></linearGradient></defs>
+<path class="road" d="M30 232H1470"/>
+<a href="https://luma.com/v3pe9rgn" aria-label="Stockholm, 18 Dec"><g class="city city--live" style="--i:0;--col:#5ee7ff" transform="translate(150 0)">
+  <g class="lm"><path d="M-88 210V164H44V210"/><path d="M-88 164l8-10H36l8 10"/>
+<path d="M-76 196v-14M-60 196v-14M-44 196v-14M-28 196v-14M-12 196v-14M4 196v-14M20 196v-14"/>
+<path d="M44 210V78H78V210"/><path d="M50 78V60H72V78"/><path d="M50 60l11-12 11 12"/>
+<path d="M61 48V36"/><circle cx="54" cy="32" r="3.5"/><circle cx="61" cy="29" r="3.5"/><circle cx="68" cy="32" r="3.5"/>
+<path d="M54 100v14M68 100v14M54 130v14M68 130v14"/></g>
+  <text class="rl" x="0" y="252" text-anchor="middle">Stockholm</text>
+  <text class="rs" x="0" y="272" text-anchor="middle"><tspan class="rs__st">18 Dec</tspan></text>
+</g></a>
+<a href="https://luma.com/daq79oa8" aria-label="Copenhagen, 22 Dec"><g class="city" style="--i:1;--col:#7fb2ff" transform="translate(450 0)">
+  <g class="lm"><path d="M-90 210V150L-72 130L-54 150V210"/><path d="M-80 168h16M-80 190h16"/><path d="M-54 210V136L-36 116L-18 136V210"/><path d="M-44 154h16M-44 176h16"/><path d="M-18 210V156L0 136L18 156V210"/><path d="M-8 174h16M-8 196h16"/><path d="M18 210V142L36 122L54 142V210"/><path d="M28 160h16M28 182h16"/><path d="M54 210V150L72 130L90 150V210"/><path d="M64 168h16M64 190h16"/><path d="M-70 226h70l-8 8h-54z"/><path d="M-36 226V182"/></g>
+  <text class="rl" x="0" y="252" text-anchor="middle">Copenhagen</text>
+  <text class="rs" x="0" y="272" text-anchor="middle"><tspan class="rs__st">22 Dec</tspan></text>
+</g></a>
+<a href="https://luma.com/znvli5g4" aria-label="Amsterdam, 23 Dec"><g class="city" style="--i:2;--col:#a07bff" transform="translate(750 0)">
+  <g class="lm"><path d="M-84 210V122Q-84 110 -77 106V96H-63V106Q-56 110 -56 122V210"/><path d="M-75 136h10M-75 158h10"/><path d="M-56 210V110Q-56 98 -49 94V84H-35V94Q-28 98 -28 110V210"/><path d="M-47 124h10M-47 146h10"/><path d="M-28 210V126Q-28 114 -21 110V100H-7V110Q0 114 0 126V210"/><path d="M-19 140h10M-19 162h10"/><path d="M0 210V104Q0 92 7 88V78H21V88Q28 92 28 104V210"/><path d="M9 118h10M9 140h10"/><path d="M28 210V118Q28 106 35 102V92H49V102Q56 106 56 118V210"/><path d="M37 132h10M37 154h10"/><path d="M56 210V128Q56 116 63 112V102H77V112Q84 116 84 128V210"/><path d="M65 142h10M65 164h10"/><path d="M-90 210H90"/><path d="M-40 222Q0 196 40 222"/></g>
+  <text class="rl" x="0" y="252" text-anchor="middle">Amsterdam</text>
+  <text class="rs" x="0" y="272" text-anchor="middle"><tspan class="rs__st">23 Dec</tspan></text>
+</g></a>
+<a href="https://luma.com/hckpmckj" aria-label="Paris, 29 Dec"><g class="city" style="--i:3;--col:#d071e8" transform="translate(1050 0)">
+  <g class="lm"><path d="M-56 210Q-30 150-13 92L-5 32 0 8 5 32 13 92Q30 150 56 210"/><path d="M-32 210Q0 172 32 210"/>
+<path d="M-38 152H38M-17 94H17M-7 52H7"/><path d="M-30 152L-13 94M30 152L13 94M-26 152L0 116 26 152"/></g>
+  <text class="rl" x="0" y="252" text-anchor="middle">Paris</text>
+  <text class="rs" x="0" y="272" text-anchor="middle"><tspan class="rs__st">29 Dec</tspan></text>
+</g></a>
+<a href="https://luma.com/worldmodels-europe" aria-label="London, Soon"><g class="city" style="--i:4;--col:#ff6ad5" transform="translate(1350 0)">
+  <g class="lm"><circle cx="-62" cy="132" r="54"/><circle cx="-62" cy="132" r="5"/>
+<path d="M-62 78V186M-116 132H-8M-100 94L-24 170M-24 94L-100 170"/><path d="M-80 210L-62 132-44 210"/>
+<path d="M2 210V74H30V210"/><circle cx="16" cy="98" r="9"/><path d="M2 74l5-10H25l5 10"/><path d="M7 64L16 24 25 64"/>
+<path d="M30 210V160H94V210"/><path d="M38 160v-10M54 160v-10M70 160v-10M86 160v-10M40 178v14M56 178v14M72 178v14"/></g>
+  <text class="rl" x="0" y="252" text-anchor="middle">London</text>
+  <text class="rs" x="0" y="272" text-anchor="middle"><tspan class="rs__st">Soon</tspan></text>
+</g></a>
+<g class="car"><path class="car__beam" d="M58 214L130 202V232Z"/><path class="car__body" d="M0 226Q1 213 13 211L22 201H41L50 211Q58 212 58 226Z"/><path class="car__win" d="M25 204H39L45 211H20Z"/><circle class="car__wh" cx="14" cy="227" r="5.5"/><circle class="car__wh" cx="45" cy="227" r="5.5"/></g>
+</svg></div></div>
+</header>
+
+<section class="band" id="tour"><div class="wrap">
+  <div class="head"><div><h2>The tour</h2></div><p class="lead" style="max-width:440px">Panel, open debate, drinks. Free, limited seats. Pick your city below.</p></div>
+  <div class="luma">
+    <iframe src="https://luma.com/embed/calendar/cal-qgdY2UFOpA8jBoh/events" title="World Models Europe events on Luma" loading="lazy" allowfullscreen aria-hidden="false" tabindex="0"></iframe>
+  </div>
+  <p class="luma__alt">Can't see the calendar? Sign up directly: <a href="https://luma.com/v3pe9rgn">Stockholm, 18 Dec</a> · <a href="https://luma.com/daq79oa8">Copenhagen, 22 Dec</a> · <a href="https://luma.com/znvli5g4">Amsterdam, 23 Dec</a> · <a href="https://luma.com/hckpmckj">Paris, 29 Dec</a> · London, date coming.</p>
+  <a class="next-leg" href="https://worldmodelsglobal.com/"><span class="next-leg__tag">2027</span><span>After Europe, the tour goes global: <b>New York, Ottawa, Dubai and Abu Dhabi</b>.</span><span class="next-leg__go">See the world tour &rarr;</span></a>
+</div></section>
+
+<section class="band pull"><div class="wrap"><figure>
+  <blockquote>&ldquo;LLMs are limited to the discrete world of text. They can&rsquo;t truly reason or plan, because they lack a model of the world.&rdquo;</blockquote>
+  <figcaption>Yann LeCun, <a href="https://www.technologyreview.com/2026/01/22/1131661/yann-lecuns-new-venture-ami-labs/">MIT Technology Review, 2026</a>. <span>That's the question each night of the tour puts on the table.</span></figcaption>
+</figure></div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><div><h2>What you get on the night</h2></div></div>
+  <div class="grid">
+    <div class="card"><h3>A small room, real talk</h3><p>Around forty people who care about the same question. You get further in two hours than a big hall does in a day.</p></div>
+    <div class="card" style="--c:var(--violet)"><h3>Your city's people</h3><p>Each panel is built from that city's own labs, robotics teams and startups, so you meet who's working on this near you.</p></div>
+    <div class="card" style="--c:var(--pink)"><h3>The whole tour's ideas</h3><p>Questions and write-ups travel from stop to stop, so you hear what Stockholm and Paris argued about too.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="build" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><h2>Build one</h2></div></div>
+  <div class="course" style="--c:var(--violet)">
+    <div><span class="tag soon">On demand, 20 modules</span><h3>World models from scratch</h3>
+    <p>From a first neural network to Dreamer, MuZero, JEPA and a small Genie, one module a day, all in code you can run. We open it in small groups. Join the list and you'll get a spot.</p>
+    <a class="more" href="https://worldmodelsstockholm.se/learn/world-models-from-scratch/">See the 20 modules</a></div>
+    <form class="join" id="course-form" action="#" method="post" novalidate>
+      <label for="course-email">Your email</label>
+      <div class="join__row"><input id="course-email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><button class="btn btn--primary" type="submit">Join the list</button></div>
+      <p class="join__note">We only email you about the course. Unsubscribe any time.</p>
+      <p class="join__msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</div></section>
+
+<section class="band" id="notify"><div class="wrap"><div class="cta">
+  <div><h2>Never miss a stop</h2><p>Follow the World Models Europe calendar on Luma. You'll get every new city and date first, before seats go.</p></div>
+  <div class="btns"><a class="btn btn--primary" href="https://luma.com/worldmodels-europe">Get event invites</a><a class="btn btn--ghost" href="mailto:hello@worldmodelsstockholm.se?subject=World%20Models%20Europe%20tour">Want to speak? Email us</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+  <div class="foot__brand"><a class="foot__logo" href="/"><img src="assets/mark-112.webp" alt="" width="32" height="32"><span>World Models Europe</span></a> <span>Contact us: <a href="mailto:hello@worldmodelsstockholm.se">hello@worldmodelsstockholm.se</a></span></div>
+  <nav class="foot" aria-label="Footer"><a href="#tour">The tour</a><a href="https://worldmodelsglobal.com/">World tour</a><a href="https://worldmodelsstockholm.se/">Stockholm</a><a href="https://worldmodelsstockholm.se/learn/">Learn</a><a href="https://luma.com/worldmodels-europe">Get event invites</a></nav>
+</div></footer>
+<script>(function(){var n=document.querySelector(".nav"),h=document.querySelector(".hero");if(!n||!h)return;function f(){n.classList.toggle("scrolled",scrollY>h.offsetHeight-70)}addEventListener("scroll",f,{passive:true});f()})();</script>
+<script src="assets/wms.js" defer></script>
+<script>
+(function(){
+  var URL="https://assets.mailerlite.com/jsonp/2848768/forms/206038637993789100/subscribe";
+  var f=document.getElementById("course-form");if(!f)return;
+  var msg=f.querySelector(".join__msg"),inp=f.querySelector("input"),btn=f.querySelector("button");
+  f.addEventListener("submit",function(e){e.preventDefault();msg.className="join__msg";
+    if(!inp.value||!inp.checkValidity()){msg.textContent="Enter a valid email address, like name@example.com.";msg.className="join__msg err";inp.focus();return}
+    var d=new URLSearchParams();d.append("fields[email]",inp.value.trim());d.append("ml-submit","1");d.append("anticsrf","true");
+    btn.disabled=true;msg.textContent="Sending...";
+    fetch(URL,{method:"POST",body:d}).then(function(r){return r.json()}).then(function(j){if(!j||!j.success)throw 0;
+      msg.textContent="Almost there. Check your inbox and click the link to confirm.";if(window.umami)umami.track("Course list signup");f.reset();
+    }).catch(function(){msg.textContent="That didn't go through. Try again in a minute, or email hello@worldmodelsstockholm.se.";msg.className="join__msg err"}).then(function(){btn.disabled=false});
+  });
+})();
+</script>
+</body>
+</html>

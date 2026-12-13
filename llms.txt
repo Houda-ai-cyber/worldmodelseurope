@@ -1,0 +1,16 @@
+# World Models Europe
+
+> World Models Europe is a tour of in-person evenings on world models in AI (AI that learns how the world works and predicts what happens next), run by Houda Abouelhouda, founder of World Models Stockholm.
+
+## Tour dates (all 2026, free, limited seats)
+- Stockholm, Fri 18 Dec, 18:00: https://luma.com/v3pe9rgn
+- Copenhagen, Tue 22 Dec, 18:30: https://luma.com/daq79oa8
+- Amsterdam, Wed 23 Dec, 18:30: https://luma.com/znvli5g4
+- Paris, Tue 29 Dec, 18:30: https://luma.com/hckpmckj
+- London: date coming
+- Next, in 2027: New York, Ottawa, Dubai, Abu Dhabi (https://worldmodelsglobal.com/)
+
+- Format: a short panel of local researchers and builders, an open debate, then drinks.
+- Calendar with every stop: https://luma.com/worldmodels-europe
+- Contact and speaking: hello@worldmodelsstockholm.se
+- Explainers and a free course: https://worldmodelsstockholm.se/learn/
